@@ -1,22 +1,56 @@
 {
-  "signal_date": "2026-11-27",
-  "next_run_date": "2026-12-04",
+  "signal_date": "2026-12-04",
+  "next_run_date": "2026-12-11",
   "stocks_in_universe": 0,
   "etfs_in_universe": 0,
   "strategies_run": [],
   "buy_signals": [
     {
-      "ticker": "QUAL30IETF.NS",
+      "ticker": "HDFCSML250.NS",
       "strategy_id": "S5_weekly_etf_breakout",
       "strategy_name": "Weekly ETF Breakout [Mod-1]",
       "signal_type": "BUY",
-      "date": "2026-11-23",
-      "rsi_weekly": 54.26,
+      "date": "2026-11-30",
+      "rsi_weekly": 55.85,
       "rsi_daily": null,
       "rsi_monthly": null,
       "macd_line_weekly": null,
       "macd_signal_weekly": null,
-      "ssf50_weekly": 20.54,
+      "ssf50_weekly": 180.17,
+      "conditions": [
+        "price_crossed_above_SSF50_weekly",
+        "RSI14_above_RSI14_MA"
+      ]
+    },
+    {
+      "ticker": "MOMOMENTUM.NS",
+      "strategy_id": "S5_weekly_etf_breakout",
+      "strategy_name": "Weekly ETF Breakout [Mod-1]",
+      "signal_type": "BUY",
+      "date": "2026-11-30",
+      "rsi_weekly": 51.69,
+      "rsi_daily": null,
+      "rsi_monthly": null,
+      "macd_line_weekly": null,
+      "macd_signal_weekly": null,
+      "ssf50_weekly": 60.86,
+      "conditions": [
+        "price_crossed_above_SSF50_weekly",
+        "RSI14_above_RSI14_MA"
+      ]
+    },
+    {
+      "ticker": "MODEFENCE.NS",
+      "strategy_id": "S5_weekly_etf_breakout",
+      "strategy_name": "Weekly ETF Breakout [Mod-1]",
+      "signal_type": "BUY",
+      "date": "2026-11-30",
+      "rsi_weekly": 59.14,
+      "rsi_daily": null,
+      "rsi_monthly": null,
+      "macd_line_weekly": null,
+      "macd_signal_weekly": null,
+      "ssf50_weekly": 102.83,
       "conditions": [
         "price_crossed_above_SSF50_weekly",
         "RSI14_above_RSI14_MA"
@@ -26,6 +60,6 @@
   "sell_signals": [],
   "urgent_alerts": [],
   "universe_changes": [],
-  "source_email_subject": "\ud83d\udcca Nifty 500 Signals \u2014 2026-11-27 | 1 BUY | 0 SELL",
-  "parsed_at": "2026-11-28T10:44:08.592514"
+  "source_email_subject": "\ud83d\udcca Nifty 500 Signals \u2014 2026-12-04 | 3 BUY | 0 SELL",
+  "parsed_at": "2026-12-05T11:01:04.136004"
 }
