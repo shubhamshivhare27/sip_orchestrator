@@ -1,13 +1,50 @@
 {
-  "signal_date": "2026-12-12",
-  "next_run_date": "2026-12-18",
+  "signal_date": "2026-12-18",
+  "next_run_date": "2026-12-25",
   "stocks_in_universe": 0,
   "etfs_in_universe": 0,
   "strategies_run": [],
   "buy_signals": [],
   "sell_signals": [],
-  "urgent_alerts": [],
+  "urgent_alerts": [
+    {
+      "ticker": "AUTOBEES.NS",
+      "reason": "Removed from Engine 2 Google Sheet master list \u2014 exit signals still monitored"
+    },
+    {
+      "ticker": "HDFCSML250.NS",
+      "reason": "Removed from Engine 2 Google Sheet master list \u2014 exit signals still monitored"
+    },
+    {
+      "ticker": "INFRABEES.NS",
+      "reason": "Removed from Engine 2 Google Sheet master list \u2014 exit signals still monitored"
+    },
+    {
+      "ticker": "ITBEES.NS",
+      "reason": "Removed from Engine 2 Google Sheet master list \u2014 exit signals still monitored"
+    },
+    {
+      "ticker": "JUNIORBEES.NS",
+      "reason": "Removed from Engine 2 Google Sheet master list \u2014 exit signals still monitored"
+    },
+    {
+      "ticker": "MID150BEES.NS",
+      "reason": "Removed from Engine 2 Google Sheet master list \u2014 exit signals still monitored"
+    },
+    {
+      "ticker": "MON100.NS",
+      "reason": "Removed from Engine 2 Google Sheet master list \u2014 exit signals still monitored"
+    },
+    {
+      "ticker": "NIFTYBEES.NS",
+      "reason": "Removed from Engine 2 Google Sheet master list \u2014 exit signals still monitored"
+    },
+    {
+      "ticker": "PSUBNKBEES.NS",
+      "reason": "Removed from Engine 2 Google Sheet master list \u2014 exit signals still monitored"
+    }
+  ],
   "universe_changes": [],
-  "source_email_subject": "\ud83d\udcca Nifty 500 Signals \u2014 2026-12-12 | 0 BUY | 0 SELL",
-  "parsed_at": "2026-12-12T17:10:02.966629"
+  "source_email_subject": "\ud83d\udcca Nifty 500 Signals \u2014 2026-12-18 | 0 BUY | 0 SELL",
+  "parsed_at": "2026-12-19T08:20:13.133231"
 }

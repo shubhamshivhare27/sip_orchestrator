@@ -1,100 +1,94 @@
 {
-  "current_month": "2026-11",
+  "current_month": "2026-12",
   "sleeves": {
     "Core": {
       "tranches_deployed": {
-        "A": 22312.5,
-        "B": 2269.5,
-        "C": 262.0
+        "A": 11543.5
       },
-      "last_deploy_iso_week": "2026-W48",
+      "last_deploy_iso_week": "2026-W51",
       "carry_forward_pct": 0.0,
-      "deployed_inr_month": 24844.0
+      "deployed_inr_month": 11543.5
     },
     "International": {
       "tranches_deployed": {
-        "A": 18811.5,
-        "B": 0,
-        "C": 0
+        "A": 4706.5
       },
-      "last_deploy_iso_week": "2026-W48",
+      "last_deploy_iso_week": "2026-W51",
       "carry_forward_pct": 0.0,
-      "deployed_inr_month": 18811.5
+      "deployed_inr_month": 4706.5
     },
     "Thematic": {
-      "tranches_deployed": {
-        "A": 5563.5
-      },
-      "last_deploy_iso_week": "2026-W45",
-      "carry_forward_pct": 0.0,
-      "deployed_inr_month": 5563.5
+      "tranches_deployed": {},
+      "last_deploy_iso_week": null,
+      "carry_forward_pct": 0.5,
+      "deployed_inr_month": 0.0
     },
     "Hedge": {
       "tranches_deployed": {},
       "last_deploy_iso_week": null,
-      "carry_forward_pct": 2.5,
+      "carry_forward_pct": 3.0,
       "deployed_inr_month": 0.0
     }
   },
   "etfs": {
     "JUNIORBEES": {
-      "month": "2026-11",
+      "month": "2026-12",
       "purchase_count_month": 0,
       "tranches_deployed": [],
       "carry_forward_inr": 0.0,
       "last_carry_accum_month": null
     },
     "MID150BEES": {
-      "month": "2026-11",
+      "month": "2026-12",
       "purchase_count_month": 0,
       "tranches_deployed": [],
       "carry_forward_inr": 0.0,
       "last_carry_accum_month": null
     },
     "MOMOMENTUM": {
-      "month": "2026-11",
+      "month": "2026-12",
       "purchase_count_month": 0,
       "tranches_deployed": [],
       "carry_forward_inr": 3587.12,
       "last_carry_accum_month": "2026-07"
     },
     "QUAL30IETF": {
-      "month": "2026-11",
+      "month": "2026-12",
       "purchase_count_month": 0,
       "tranches_deployed": [],
       "carry_forward_inr": 0.0,
       "last_carry_accum_month": null
     },
     "NIFTYIETF": {
-      "month": "2026-11",
+      "month": "2026-12",
       "purchase_count_month": 0,
       "tranches_deployed": [],
       "carry_forward_inr": 0.0,
       "last_carry_accum_month": null
     },
     "MOUS500": {
-      "month": "2026-11",
+      "month": "2026-12",
       "purchase_count_month": 0,
       "tranches_deployed": [],
       "carry_forward_inr": 0.0,
       "last_carry_accum_month": null
     },
     "MON100": {
-      "month": "2026-11",
+      "month": "2026-12",
       "purchase_count_month": 0,
       "tranches_deployed": [],
       "carry_forward_inr": 0.0,
       "last_carry_accum_month": null
     },
     "MAFANG": {
-      "month": "2026-11",
+      "month": "2026-12",
       "purchase_count_month": 0,
       "tranches_deployed": [],
       "carry_forward_inr": 0.0,
       "last_carry_accum_month": null
     },
     "HSET": {
-      "month": "2026-11",
+      "month": "2026-12",
       "purchase_count_month": 0,
       "tranches_deployed": [],
       "carry_forward_inr": 0.0,
