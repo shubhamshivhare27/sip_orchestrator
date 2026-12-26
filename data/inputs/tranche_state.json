@@ -3,19 +3,21 @@
   "sleeves": {
     "Core": {
       "tranches_deployed": {
-        "A": 11543.5
+        "A": 11543.5,
+        "B": 7113.0
       },
-      "last_deploy_iso_week": "2026-W51",
+      "last_deploy_iso_week": "2026-W52",
       "carry_forward_pct": 0.0,
-      "deployed_inr_month": 11543.5
+      "deployed_inr_month": 18656.5
     },
     "International": {
       "tranches_deployed": {
-        "A": 4706.5
+        "A": 4706.5,
+        "B": 2637.0
       },
-      "last_deploy_iso_week": "2026-W51",
+      "last_deploy_iso_week": "2026-W52",
       "carry_forward_pct": 0.0,
-      "deployed_inr_month": 4706.5
+      "deployed_inr_month": 7343.5
     },
     "Thematic": {
       "tranches_deployed": {},

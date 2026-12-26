@@ -1,6 +1,6 @@
 {
-  "signal_date": "2026-12-18",
-  "next_run_date": "2026-12-25",
+  "signal_date": "2026-12-25",
+  "next_run_date": "2027-01-01",
   "stocks_in_universe": 0,
   "etfs_in_universe": 0,
   "strategies_run": [],
@@ -45,6 +45,6 @@
     }
   ],
   "universe_changes": [],
-  "source_email_subject": "\ud83d\udcca Nifty 500 Signals \u2014 2026-12-18 | 0 BUY | 0 SELL",
-  "parsed_at": "2026-12-19T08:20:13.133231"
+  "source_email_subject": "\ud83d\udcca Nifty 500 Signals \u2014 2026-12-25 | 0 BUY | 0 SELL",
+  "parsed_at": "2026-12-26T08:55:09.188380"
 }
